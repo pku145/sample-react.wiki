@@ -1,3 +1,6 @@
+ $('#myModal').on('show.bs.modal', function (event) {})
+
+
 var arr1 = {1:{
 		"id":1,
     "name": "root",
