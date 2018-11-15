@@ -1,0 +1,1 @@
+user is removed from member of current working organization.
